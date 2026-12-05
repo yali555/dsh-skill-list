@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill 列表",
+    "description": "一次列出所有可用 skill 的名称、描述、来源、调用策略与位置，无需逐个打开 SKILL.md。"
+  }
+}

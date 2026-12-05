@@ -1,0 +1,48 @@
+{
+  "name": "dsh-skill-list",
+  "version": "1.0.0",
+  "description": "Lists every skill available in this Harness — name, description, source, invocation policy and location — from one tool call, without opening any SKILL.md.",
+  "license": "MIT",
+  "author": "yali555",
+  "homepage": "https://github.com/yali555/dsh-skill-list#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yali555/dsh-skill-list.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yali555/dsh-skill-list/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "bundle",
+    "skill",
+    "catalog",
+    "cordis"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill List",
+    "description": "Lists every available skill with its description, source, invocation policy and location, so the catalog is readable without opening each SKILL.md."
+  }
+}
